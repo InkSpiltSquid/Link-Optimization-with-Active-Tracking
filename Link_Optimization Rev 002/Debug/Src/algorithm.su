@@ -1,0 +1,5 @@
+../Src/algorithm.c:31:5:random_index	16	static
+../Src/algorithm.c:37:13:Read_RSSI	24	static
+../Src/algorithm.c:65:7:averageRSSI_X	16	static
+../Src/algorithm.c:76:7:averageRSSI_Y	16	static
+../Src/algorithm.c:114:6:initializeGlobalVariables	8	static
